@@ -9,7 +9,8 @@
 9. rename repository type2-runtime to runtime in branch `v2` (which becomes default)
 10. create issue to discuss v2.2 change: squashfs as mandatory payload format (optionally requiring zstd as the only option)
 
--- not so urgent --
+#### less urgent
+
 11. discuss introduction of resource system (similar to elfres) for v3.0 or even v2.x (TODO: dig out that one issue where we discussed that zip in between runtime and payload)
 12. create branch `v3`: remove magic bytes at offset 0x8 (to restore compatibility with ld-linux)
 
@@ -47,7 +48,7 @@ extends source code version by build number, e.g. runtime-x86_64-2.0.1+gha12345
 timeline
 ========
 
-release spec v2.1 (and all intermediate steps) by the end of KW 29
-have runtime v2.1 feature complete by the end of KW 30 (that means if need be with the existing questionable build system)
-have AppImageLauncher v3 released by end of KW 31
-release new appimagetool v14.0.0/point release by date/whatever by end of KW 32
+- release spec v2.1 (and all intermediate steps) by the end of KW 29
+- have runtime v2.1 feature complete by the end of KW 30 (that means if need be with the existing questionable build system)
+- have AppImageLauncher v3 released by end of KW 31
+- release new appimagetool v14.0.0/point release by date/whatever by end of KW 32
